@@ -1,5 +1,5 @@
 ---
-name: odoo-anything
+name: odoo-to-anything
 description: Port or migrate the business logic of an Odoo module (POS, sale, stock, purchase, account, MRP, HR, loyalty, custom addons, any version) to another language or framework - React, React Native, Next.js, TypeScript, Flutter/Dart, Kotlin, Swift, Go, Rust, .NET, Node - without changing its business rules. Records what the real Odoo does, lists every rule the module carries, and refuses a port that differs. Use it whenever someone wants to convert, rewrite, clone, rebuild, extract or "take the logic out of" an Odoo module or screen, build an app that must behave like Odoo, replace the Odoo POS or backend UI with a custom front end, or check that such a rewrite still computes the same prices, taxes, stock or accounting. Also in Vietnamese - "chuyển đổi module Odoo", "viết lại POS Odoo bằng React", "port nghiệp vụ Odoo". Not for writing or fixing ordinary Odoo modules, or upgrading between Odoo versions.
 ---
 
@@ -28,7 +28,7 @@ never the proof. A unit is done when `gate` passes, the port when `done` passes,
 | [references/targets/](references/targets/) | the file for the target: `react.md`, `react-native.md`, `other.md` |
 | [references/domains/pos.md](references/domains/pos.md) | when porting Point of Sale: map of its rules and port order |
 
-`$SKILL` is this folder. Below, `oa` stands for `python3 "$SKILL/scripts/odoo_anything.py"`, run from the
+`$SKILL` is this folder. Below, `oa` stands for `python3 "$SKILL/scripts/odoo_to_anything.py"`, run from the
 folder that holds `port/`. If something looks off with the tools themselves, `oa selftest` checks that they
 still refuse planted wrong ports.
 

@@ -10,7 +10,7 @@ import { parseArgs } from "node:util";
 
 import { fatal, installOdooLoader } from "./odoo_loader.mjs";
 
-const SCHEMA = "odoo-anything/recording@1";
+const SCHEMA = "odoo-to-anything/recording@1";
 const HELDOUT_MODULUS = 5n;
 const HELDOUT_MIN_CASES = 20;
 

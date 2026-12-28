@@ -22,7 +22,7 @@ import smtplib
 import sys
 import traceback
 
-SCHEMA = "odoo-anything/recording@1"
+SCHEMA = "odoo-to-anything/recording@1"
 HELDOUT_MODULUS = 5
 HELDOUT_MIN_CASES = 20
 

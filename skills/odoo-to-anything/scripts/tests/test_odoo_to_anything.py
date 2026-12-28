@@ -1,4 +1,4 @@
-"""Tests for odoo_anything.py. Run: python3 -m unittest discover -s scripts/tests"""
+"""Tests for odoo_to_anything.py. Run: python3 -m unittest discover -s scripts/tests"""
 
 import json
 import shutil
@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import odoo_anything as oa  # noqa: E402
+import odoo_to_anything as oa  # noqa: E402
 
 MODEL = '''from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError

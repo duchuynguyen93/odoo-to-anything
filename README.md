@@ -1,4 +1,4 @@
-# odoo-anything
+# odoo-to-anything
 
 A skill for AI coding agents: port the business logic of an Odoo module (Point of Sale, Sales, Stock,
 your own addons) to React, React Native, Flutter, Go or any other language **without changing the
@@ -22,13 +22,13 @@ Inspired by the record, port, compare, gate loop of [rust-anything](https://gith
 ## Install
 
 ```sh
-git clone https://github.com/duchuynguyen93/odoo-anything.git
+git clone https://github.com/duchuynguyen93/odoo-to-anything.git
 mkdir -p ~/.claude/skills
-ln -s "$PWD/odoo-anything/skills/odoo-anything" ~/.claude/skills/odoo-anything
+ln -s "$PWD/odoo-to-anything/skills/odoo-to-anything" ~/.claude/skills/odoo-to-anything
 ```
 
-For another agent, put `skills/odoo-anything` where it looks for skills, or tell it to read
-`skills/odoo-anything/SKILL.md`. Everything is Markdown plus scripts without dependencies.
+For another agent, put `skills/odoo-to-anything` where it looks for skills, or tell it to read
+`skills/odoo-to-anything/SKILL.md`. Everything is Markdown plus scripts without dependencies.
 
 Then ask, for example:
 
@@ -79,7 +79,7 @@ Not affiliated with or endorsed by Odoo S.A. Odoo is a trademark of Odoo S.A.
 ## Development
 
 ```sh
-python3 -m unittest discover -s skills/odoo-anything/scripts/tests
-node --test skills/odoo-anything/scripts/tests/test_record_js.mjs
-python3 skills/odoo-anything/scripts/odoo_anything.py selftest   # plants wrong ports, each must be refused
+python3 -m unittest discover -s skills/odoo-to-anything/scripts/tests
+node --test skills/odoo-to-anything/scripts/tests/test_record_js.mjs
+python3 skills/odoo-to-anything/scripts/odoo_to_anything.py selftest   # plants wrong ports, each must be refused
 ```

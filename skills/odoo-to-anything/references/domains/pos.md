@@ -100,7 +100,7 @@ Contract in 20.0, for a new front end that keeps Odoo:
 
 ## Extenders
 
-`odoo_anything.py extenders point_of_sale` lists them for your source. Those that change
+`odoo_to_anything.py extenders point_of_sale` lists them for your source. Those that change
 sales rules most: `pos_loyalty` (rewards as lines, points, gift cards), `pos_restaurant`
 (tables, courses, splitting, tips after payment), `pos_hr` (cashier rights: price, discount, refund),
 `pos_discount`, `pos_sale` (down payments, settling quotations), `pos_stock` (deliveries, lots, cost), `pos_self_order`,

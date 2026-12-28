@@ -25,7 +25,7 @@ port/
 
 ```json
 {
-  "schema": "odoo-anything/port@1",
+  "schema": "odoo-to-anything/port@1",
   "odoo_version": "20.0",
   "addons_paths": ["/abs/odoo/addons", "/abs/odoo/odoo/addons", "/abs/custom"],
   "modules": ["point_of_sale", "pos_restaurant"],
@@ -164,7 +164,7 @@ browser instead: see [recording.md](recording.md).
 
 ```json
 {
-  "schema": "odoo-anything/recording@1", "unit": "order_totals", "recorder": "python",
+  "schema": "odoo-to-anything/recording@1", "unit": "order_totals", "recorder": "python",
   "odoo_version": "20.0", "modules": {"point_of_sale": "20.0.1.0.2"},
   "user": "cashier", "seed": 1,
   "float_tolerance": 0, "error_compare": "type+message",
@@ -180,7 +180,7 @@ browser instead: see [recording.md](recording.md).
 ## Commands
 
 ```sh
-oa() { python3 "$SKILL/scripts/odoo_anything.py" "$@"; }   # run from the folder that contains port/
+oa() { python3 "$SKILL/scripts/odoo_to_anything.py" "$@"; }   # run from the folder that contains port/
 oa init --version 20.0 --addons <path>... --modules a,b [--runner "npx tsx port/runner.ts"]
 oa modules [--add a,b] [--remove c] [--add-core FILE] [--remove-core FILE]   # show or change what is ported
 oa extenders <module> [--installed a,b,c | --installed FILE]   # who extends it, and how; works before init

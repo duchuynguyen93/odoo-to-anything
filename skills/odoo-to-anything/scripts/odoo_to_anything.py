@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""odoo-anything: inventory the business rules of Odoo modules and refuse ports that differ.
+"""odoo-to-anything: inventory the business rules of Odoo modules and refuse ports that differ.
 
 Formats and behaviour are described in references/formats.md. Standard library only.
 Exit codes: 0 pass, 1 the check failed, 2 wrong usage or missing files.
@@ -29,8 +29,8 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.parsers import expat
 
-PORT_SCHEMA = "odoo-anything/port@1"
-LEDGER_SCHEMA = "odoo-anything/ledger@1"
+PORT_SCHEMA = "odoo-to-anything/port@1"
+LEDGER_SCHEMA = "odoo-to-anything/ledger@1"
 
 STATUSES = ("open", "ported", "server", "platform", "dropped")
 KINDS = (
@@ -2285,7 +2285,7 @@ def selftest_record(port, source, with_errors=True):
         (unit / name).write_text("".join(json.dumps(c) + "\n" for c in content), encoding="utf-8")
         hashes[name] = sha256_file(unit / name)
     write_json(unit / "recorded-from.json", {
-        "schema": "odoo-anything/recording@1", "unit": "total", "recorder": "python", "odoo_version": "20.0",
+        "schema": "odoo-to-anything/recording@1", "unit": "total", "recorder": "python", "odoo_version": "20.0",
         "modules": {}, "user": None, "seed": 1, "float_tolerance": 0, "error_compare": "type+message",
         "sha256": hashes, "sources": {str(source): sha256_file(source)}, "warnings": []})
 

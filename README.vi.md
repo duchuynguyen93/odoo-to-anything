@@ -1,4 +1,4 @@
-# odoo-anything
+# odoo-to-anything
 
 Skill cho AI agent: chuyển nghiệp vụ của một module Odoo (POS, bán hàng, kho, module tự viết) sang React,
 React Native, Flutter, Go hay ngôn ngữ khác **mà không làm sai nghiệp vụ**.
@@ -20,9 +20,9 @@ Mỗi bản ghi gắn với một phiên bản Odoo và một bộ module. Odoo 
 ## Cài đặt
 
 ```sh
-git clone https://github.com/duchuynguyen93/odoo-anything.git
+git clone https://github.com/duchuynguyen93/odoo-to-anything.git
 mkdir -p ~/.claude/skills
-ln -s "$PWD/odoo-anything/skills/odoo-anything" ~/.claude/skills/odoo-anything
+ln -s "$PWD/odoo-to-anything/skills/odoo-to-anything" ~/.claude/skills/odoo-to-anything
 ```
 
 Rồi yêu cầu, ví dụ:
